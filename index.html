@@ -202,11 +202,11 @@ footer{border-top:1px solid var(--line);padding:64px 0 30px;font-size:15.5px;col
   <div><b>Site</b><ul><li><a href="#services">Services</a></li><li><a href="#work">Our work</a></li><li><a href="#about">About us</a></li><li><a href="#insurance">Insurance</a></li><li><a href="#contact">Contact</a></li></ul></div>
   <div><b>Services</b><ul><li><a href="#services">Collision repair</a></li><li><a href="#services">Scratches and body work</a></li><li><a href="#services">Paint</a></li><li><a href="#services">Polishing and ceramic</a></li><li><a href="#services">Detailing</a></li></ul></div>
   <div><b>Contact</b><ul><li><a href="tel:+14257727779">(425) 772-7779</a></li><li>11914 124th Ave NE, Kirkland, WA 98034</li><li>Mon – Fri 11 AM – 7 PM</li><li>Saturday 11 AM – 5 PM</li></ul></div>
-</div><div class="end"><span>© <span id="yr">2026</span> Kirkland Auto Services</span><a href="privacy.html">Privacy policy</a></div></div></footer>
+</div><div class="end"><span>© Kirkland Auto Services · Since 2026</span><a href="privacy.html">Privacy policy</a></div></div></footer>
 <script>
 const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const API='https://script.google.com/macros/s/AKfycbyPx7N52CLk6r-35fNogmbA5j_W1Ys40enqcxCbGldGgbuDaFZso8iBI2tDQC39K0tr/exec';
-$('yr').textContent=new Date().getFullYear();
+
 // header and phone menu
 const head=$('top'),nav=$('nav'),menu=$('menu'),shut=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded',false);document.body.style.overflow=''};
 addEventListener('scroll',()=>head.classList.toggle('on',scrollY>12),{passive:true});
